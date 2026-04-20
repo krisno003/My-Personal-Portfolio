@@ -1,0 +1,58 @@
+/* Portfolio Section Styles */
+.portfolio-section {
+  background-color: #f8f9fa;
+}
+
+.portfolio-item {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+  margin-bottom: 3rem;
+}
+
+.portfolio-item.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.portfolio-item img {
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item img:hover {
+  transform: scale(1.05);
+}
+
+.personal-portfolio {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.7s ease;
+}
+
+.personal-portfolio.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.personal-photo {
+  max-width: 340px;
+  border: 4px solid #007bff;
+}
+
+.portfolio-item h3 {
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.portfolio-item p {
+  margin-bottom: 1.5rem;
+  color: #6c757d;
+}
+
+.portfolio-item ul li {
+  margin-bottom: 0.5rem;
+}
+
+.portfolio-item .btn {
+  margin-top: 1rem;
+}

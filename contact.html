@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Krisno Bormon</title>
+    <link rel="stylesheet" href="/Css/bootstrap.min.css">
+    <link rel="stylesheet" href="/Css/nabaAndFoot.css">
+    <link rel="stylesheet" href="/Css/contact.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Krisno</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="#mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="navbar-hero text-center text-white">
+            <h1 class="display-5">Contact</h1>
+            <p class="lead">Get in touch for projects and inquiries.</p>
+        </div>
+    </header>
+    <section class="contact-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Get In Touch</h2>
+
+            <div class="row g-5">
+                <div class="col-md-5">
+                    <div class="contact-info">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="icon-box me-3">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-location-dot"></i>
+                                <h5>Location:</h5>
+                                <p class="mb-0">Ati Bazar, Keranigonj, Dhaka</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-4 ">
+                            <div class="icon-box me-3 ">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-envelope"></i>
+                                <h5>Email:</h5>
+                                <p class="mb-0">info@krisnobormon.com</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="icon-box me-3">
+                                <i class="bi bi-phone"></i>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-phone"></i>
+                                <h5>Call:</h5>
+                                <p class="mb-0">+880 1866137929</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-7">
+                    <form action="#" method="POST" class="p-4 border rounded shadow-sm bg-light">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Your Name</label>
+                                <input type="text" class="form-control" placeholder="Krisno Bormon" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Your Email</label>
+                                <input type="email" class="form-control" placeholder="info@krisnobormon.com" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Subject</label>
+                            <input type="text" class="form-control" placeholder="How can we help?" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="5" placeholder="Write your message here..."
+                                required></textarea>
+                        </div>
+                        
+                       <button type="submit" id="sendMessageBtn" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+                <div class="container mt-5">
+                    <h2 class="text-center mb-4">Find My Location</h2>
+                    <div id="map"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <h5>Krisno Bormon</h5>
+                    <p class="small text-white">Building modern web experiences with passion and precision.</p>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="portfolio.html" class="text-white text-decoration-none">Portfolio</a></li>
+                        <li><a href="#contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h5>Contact</h5>
+                    <p class="small mb-1">Email: info@krisnobormon.com</p>
+                    <p class="small">Phone: +880 1866137929</p>
+                </div>
+
+
+            </div>
+
+            <hr class="my-4 border-secondary">
+
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Krisno Bormon. All rights reserved.</p>
+            </div>
+            <div class="col-md-3 mb-4">
+                <h5>Bangladesh Date and Time</h5>
+                <div class="p-2 border border-secondary rounded bg-black">
+                    <p id="live-time" class="h4 mb-0 text-primary fw-bold">00:00:00</p>
+                    <p id="live-date" class="small mb-0">Loading date...</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/js/nabaAndFoot.js"></script>
+    <script src="/js/contact.js"></script>
+</body>
+
+</html>

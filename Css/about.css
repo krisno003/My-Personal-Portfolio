@@ -1,0 +1,142 @@
+/* Carousel Styles for About Page */
+.carousel-container {
+  position: relative;
+  margin-top: 56px; /* Adjust for fixed navbar */
+  height: calc(100vh - 56px);
+}
+
+#carouselExampleCaptions {
+  height: 100%;
+  overflow: hidden;
+}
+
+#carouselExampleCaptions .carousel-item {
+  height: 100%;
+}
+
+#carouselExampleCaptions .carousel-item img {
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.7);
+}
+
+#carouselExampleCaptions .carousel-caption {
+  bottom: 20%;
+  text-align: left;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+#carouselExampleCaptions .carousel-caption h5 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+#carouselExampleCaptions .carousel-caption p {
+  font-size: 1.2rem;
+  color: #f8f9fa;
+  margin: 0;
+}
+
+#carouselExampleCaptions .carousel-control-prev,
+#carouselExampleCaptions .carousel-control-next {
+  width: 5%;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+/* About Section Animation */
+.about-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.about-section.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Clients Section Animation */
+.clients-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.clients-section.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.clients-section .client-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.clients-section .client-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Skills Section Animation */
+.skills-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.skills-section.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.skills-section .progress-bar {
+  transition: width 1.5s ease;
+}
+
+#carouselExampleCaptions .carousel-control-prev:hover,
+#carouselExampleCaptions .carousel-control-next:hover {
+  opacity: 1;
+}
+
+#carouselExampleCaptions .carousel-indicators {
+  bottom: 20px;
+}
+
+#carouselExampleCaptions .carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 5px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+#carouselExampleCaptions .carousel-indicators button.active {
+  background-color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .carousel-container {
+    height: calc(100vh - 56px);
+  }
+
+  #carouselExampleCaptions .carousel-caption {
+    bottom: 10%;
+    padding: 15px;
+  }
+
+  #carouselExampleCaptions .carousel-caption h5 {
+    font-size: 1.8rem;
+  }
+
+  #carouselExampleCaptions .carousel-caption p {
+    font-size: 1rem;
+  }
+}

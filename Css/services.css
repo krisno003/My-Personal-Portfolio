@@ -1,0 +1,124 @@
+/* Services Section */
+.services-block {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.services-block.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#services-cards .service-card {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.75s ease;
+  border: 1px solid #e9ecef;
+  background-color: #fff;
+}
+
+#services-cards .service-card.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#services-cards .service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.1);
+}
+
+#services-cards .service-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.services-heading {
+  color: #007bff;
+}
+
+.services-heading {
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+#services-cards .service-card {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: all 0.75s ease;
+  background: #fff;
+  border: 1px solid #e9ecef;
+}
+
+#services-cards .service-card.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#services-cards .service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.1);
+}
+
+#services-cards .service-card h4 {
+  margin-top: 0.8rem;
+}
+
+#services-cards .service-card p {
+  color: #6c757d;
+}
+
+.clients-block {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+  background-color: #f5f7fb;
+}
+
+.clients-block.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#clients-cards .client-card {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.75s ease;
+  border: 1px solid #e9ecef;
+  background-color: #fff;
+}
+
+#clients-cards .client-card.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#clients-cards .client-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.09);
+}
+
+/* client image removed, no need for image style now */
+.clients-heading {
+  color: #343a40;
+  margin-bottom: 1rem;
+}
+/* Customizing the active state background */
+.accordion-button:not(.collapsed) {
+    background-color: #e7f1ff; /* Light blue from your image */
+    color: #0c63e4;
+    box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
+}
+
+/* Optional: Center the title to match your layout */
+h2 {
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Ensure the container doesn't span the full width on large screens */
+.accordion {
+    max-width: 800px;
+    margin: 0 auto;
+}

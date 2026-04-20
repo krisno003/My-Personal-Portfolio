@@ -1,0 +1,88 @@
+.navbar-brand{
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.navbar {
+  transition: all 0.45s ease;
+  transform: translateY(-100%);
+  opacity: 0;
+  padding: 0.9rem 1rem;
+}
+.navbar.navbar-loaded {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.navbar .nav-link {
+  position: relative;
+  color: #f8f9fa;
+  transition: color 0.3s ease;
+}
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #ffd700;
+  transition: width 0.3s ease, left 0.3s ease;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #ffffff;
+}
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  width: 100%;
+  left: 0;
+}
+
+.navbar.shrink {
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
+  background: #0b5ed7;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.27);
+}
+
+.navbar-hero {
+  min-height: 260px;
+  padding-top: 110px;
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: #ffffff;
+}
+
+.navbar-hero h1,
+.navbar-hero p {
+  animation: fadeInUp 0.9s ease both;
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(18px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Footer styles */
+.footer {
+  background: linear-gradient(135deg, #1e3a8a 0%, #7c3aed 100%);
+  color: #ffffff;
+  transform: translateY(50px);
+  opacity: 0;
+  transition: all 0.6s ease;
+}
+.footer.footer-visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+.footer h5 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+.footer a:hover {
+  color: #fbbf24 !important;
+  text-decoration: none;
+}
+.footer hr {
+  border-color: rgba(255, 255, 255, 0.3);
+}
